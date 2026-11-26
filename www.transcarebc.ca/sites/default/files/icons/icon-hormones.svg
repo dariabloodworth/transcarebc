@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="b" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" width="174.668" height="174.668" viewBox="0 0 174.668 174.668">
+  <g id="c" data-name="Layer 1">
+    <g>
+      <circle cx="87.334" cy="87.334" r="87.334" fill="#196e99" stroke-width="0"/>
+      <g>
+        <polyline points="44.809 105.373 81.017 93.361 67.503 54.048" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.051"/>
+        <polyline points="111.59 70.895 81.017 93.361 89.842 127.799" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.051"/>
+        <polyline points="89.842 127.799 133.337 107.323 111.59 70.895" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.051"/>
+        <circle cx="81.017" cy="93.361" r="12.923" fill="#196e99" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+        <circle cx="133.337" cy="107.323" r="12.336" fill="#196e99" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+        <circle cx="67.503" cy="54.048" r="16.844" fill="#196e99" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+        <circle cx="111.59" cy="70.895" r="11.06" fill="#196e99" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.252"/>
+        <circle cx="89.842" cy="127.799" r="11.019" fill="#196e99" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.252"/>
+        <circle cx="44.809" cy="105.373" r="10.519" fill="#196e99" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.252"/>
+      </g>
+    </g>
+  </g>
+</svg>
